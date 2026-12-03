@@ -1,9 +1,11 @@
 # Hanzala Tahir
 
-Electrical engineer working on embedded systems, FPGA/RTL design and hardware that actually gets built and tested.
+Electrical engineer working on embedded firmware, PCB design and hardware that actually gets built and tested.
 BS Electrical Engineering (Computer Engineering), FAST Islamabad, 2025. Gold medal.
 
-- **Embedded & FPGA Designer, QVISE (NASTP), 2025–26:** GNSS acquisition and tracking IP in Verilog on Zynq-7000, UART IP. The work is classified, so none of it is here.
+**Open to embedded firmware development and PCB design roles.**
+
+- **Embedded Systems Engineer, QVISE (NASTP), 2025–26:** GNSS receiver work. It is classified, so none of it is here.
 - **R&D Engineer, PLC Group, 2026:** real-time IoT data pipelines and ClickHouse for a remote-site monitoring platform.
 - **Freelance and personal builds:** drones, robots, 3D printers, PCBs. These are below.
 
@@ -22,11 +24,10 @@ Private, available on request:
 
 ## Tools
 
-**Embedded:** C, STM32 (HAL, DMA, timers, CMSIS-DSP), ESP32, AVR assembly, ArduPilot, Klipper
-**FPGA / IC:** Verilog, Vivado, Zynq-7000, Simulink HDL, Cadence Virtuoso (layout, DRC/LVS)
-**Hardware:** PCB design (KiCad, EasyEDA), LTspice, oscilloscopes, logic analyzers, debuggers
-**CAD:** Fusion 360, Blender, AutoCAD
-**Software:** Python, Go, ClickHouse, Redis
+- **Embedded:** C, STM32 (HAL, DMA, timers, CMSIS-DSP), ESP32, AVR assembly, ArduPilot, Klipper
+- **Hardware:** PCB design (KiCad, EasyEDA), LTspice, oscilloscopes, logic analyzers, debuggers
+- **CAD:** Fusion 360, Blender, AutoCAD
+- **Software:** Python, Go, ClickHouse, Redis
 
 ## Contact
 
