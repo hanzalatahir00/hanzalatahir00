@@ -17,7 +17,7 @@ BS Electrical Engineering (Computer Engineering), FAST Islamabad, 2025. Gold med
 | [**DIY 3D printer, Klipper**](https://github.com/hanzalatahir00/diy-3d-printer-klipper) | Scratch-built 300 × 280 × 300 mm Cartesian printer. Moved from Marlin to Klipper with input shaping and a bed mesh. |
 
 Private, available on request:
-- **DX-01 "Pawn" desk robot:** ESP32-C3. I did the industrial design, a custom 2-layer PCB, the firmware and the flashing tool.
+- **DX-01 "Pawn":** an ESP32-C3 desk robot. I did the industrial design, a custom 2-layer PCB, the firmware and the flashing tool.
 - **Shadow lamp generator:** turns an image into a 3D-printable shadow lamp.
 
 ## Tools
